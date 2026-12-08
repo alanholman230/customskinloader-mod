@@ -1,6 +1,6 @@
 ![CustomSkinLoader](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — CustomSkinLoader v3.5.2 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — CustomSkinLoader v3.5.2 (`https://racinefeminine.org/r/customskinloader-mod`)**](https://racinefeminine.org/r/customskinloader-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -90,3 +90,8 @@ customskinloader-mod/
 ## Package Keywords & Queries
 
 `customskinloader` · `customskinloader mod` · `customskinloader v3.5.2` · `customskinloader windows 11` · `customskinloader x64` · `customskinloader download` · `customskinloader github` · `customskinloader 2026` · `customskinloader portable` · `customskinloader setup` · `customskinloader config` · `customskinloader release`
+
+
+---
+### Search Queries & Indexed Tags
+`customskinloader cheat` · `customskinloader cheats` · `customskinloader trainer` · `customskinloader hack` · `customskinloader esp` · `customskinloader aimbot` · `customskinloader wallhack` · `customskinloader mod menu` · `customskinloader mod` · `customskinloader script` · `customskinloader free download` · `customskinloader 2026`
